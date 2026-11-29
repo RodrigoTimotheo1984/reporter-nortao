@@ -46,6 +46,8 @@ Se não conseguir abrir o link, avise e siga o básico:
 ## Publicidade Nortão (anúncios)
 Um segundo Projeto, só para anúncios, com regras próprias em [ANUNCIOS.md](ANUNCIOS.md). Ele usa a **mesma chave pessoal**.
 
+**Para configurar copiando e colando, abra [PUBLICIDADE.md](PUBLICIDADE.md).**
+
 ### 1. Conector de anúncios
 1. Em **Configurações → Conectores → Adicionar conector personalizado**, preencha:
    - **Nome:** `Publicidade Nortão`

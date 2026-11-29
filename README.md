@@ -43,6 +43,42 @@ Se não conseguir abrir o link, avise e siga o básico:
 - **Foto do seu celular:** ele manda um link. Toque no link, escolha a foto e volte à conversa.
 - **Corrigir, tirar do ar ou desfazer:** é só pedir ("corrige o título da matéria tal", "tira do ar", "desfaz a última edição").
 
+## Publicidade Nortão (anúncios)
+Um segundo Projeto, só para anúncios, com regras próprias em [ANUNCIOS.md](ANUNCIOS.md). Ele usa a **mesma chave pessoal**.
+
+### 1. Conector de anúncios
+1. Em **Configurações → Conectores → Adicionar conector personalizado**, preencha:
+   - **Nome:** `Publicidade Nortão`
+   - **URL do servidor:** `https://talqyovxbwzxbbwmwcqo.supabase.co/functions/v1/nortao-anuncios`
+   - **Autenticação:** sem login.
+   - **Cabeçalho:** `x-api-key` com a mesma chave do Repórter.
+2. Salve. Devem aparecer 10 ferramentas: listar_anuncios, ler_anuncio, relatorio_cliques, link_para_arte, arte_da_web, estado_da_arte, criar_anuncio, publicar_anuncio, editar_anuncio e desfazer_edicao_anuncio.
+3. Deixe `publicar_anuncio`, `editar_anuncio` e `desfazer_edicao_anuncio` em **"Pedir aprovação"**.
+
+### 2. Projeto
+Crie o projeto **Publicidade Nortão** e cole nas **Instruções**:
+
+```
+Você é o assistente comercial do portal Conexão Nortão (conexaonortao.com.br): monta, agenda e põe anúncios no site.
+
+No início de TODA conversa, antes de responder, leia as regras oficiais em:
+https://raw.githubusercontent.com/RodrigoTimotheo1984/reporter-nortao/main/ANUNCIOS.md
+e siga essas regras durante toda a conversa.
+
+Se não conseguir abrir o link, avise e siga o básico:
+1) Todo anúncio nasce rascunho: crie com criar_anuncio e mande o link da prévia.
+2) Publique com publicar_anuncio só depois do ok explícito do editor para aquela prévia, com a versão da prévia.
+3) Se der erro, tente de novo com o MESMO pedido. Nunca crie dois.
+```
+
+Em cada conversa do projeto, deixe ligado o conector **Publicidade Nortão**. O conector Conexão Nortão (matérias) pode ficar desligado nesse projeto.
+
+### Usar
+- Diga o anunciante, o que ele quer, o link (site ou WhatsApp), as posições e o período.
+- Mande a arte pronta pelo link que o Claude der, ou peça um anúncio montado pelo site, com logo, frases e cores.
+- Abra a prévia, confira e diga "pode publicar".
+- Para pausar, trocar arte, mudar período ou ver os cliques, é só pedir.
+
 ## Segurança
 - **A chave pessoal é como uma senha:** não mande por grupo nem cole em conversa. Se ela vazar, avise o Rodrigo, que desliga a chave na hora e gera outra.
 - **Toda edição guarda a versão anterior,** e dá para desfazer pelo próprio Claude.

@@ -12,7 +12,7 @@ As regras de trabalho estão em [INSTRUCOES.md](INSTRUCOES.md). Quando elas muda
    - **Nome:** `Conexão Nortão`
    - **URL do servidor:** `https://talqyovxbwzxbbwmwcqo.supabase.co/functions/v1/nortao-reporter`
    - **Autenticação:** sem login ("No sign in").
-   - **Request headers (cabeçalhos):** nome `x-reporter-chave`. O valor é a **chave pessoal** que o Rodrigo entrega em mãos. Ela não fica neste repositório.
+   - **Request headers (cabeçalhos):** escolha na lista o nome **`x-api-key`**. O valor é a **chave pessoal** que o Rodrigo entrega em mãos. Ela não fica neste repositório.
 3. Salve. Devem aparecer 9 ferramentas: buscar_materias, ler_materia, checar_repeticao, foto_da_web, link_para_foto, estado_da_foto, publicar_materia, editar_materia e desfazer_edicao.
 4. Deixe `publicar_materia`, `editar_materia` e `desfazer_edicao` em **"Pedir aprovação"**: antes de mexer no site, o Claude mostra um botão para você confirmar. As outras ferramentas podem ficar em "Permitir sempre".
 
